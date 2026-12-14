@@ -1,0 +1,25 @@
+{
+  "DESIGN_NAME": "matrix_vector_multiplier",
+  "VERILOG_FILES": "dir::src/matrix_vector_multiplier.v",
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 10,
+  "SYNTH_PARAMETERS": [
+    "N=4",
+    "WIDTH=8",
+    "FULL_OUT=0"
+  ],
+  "FP_SIZING": "absolute",
+  "DIE_AREA": [
+    0,
+    0,
+    148.12,
+    133.28
+  ],
+  "CORE_AREA": [
+    0,
+    0,
+    148.12,
+    133.28
+  ],
+  "PL_TARGET_DENSITY_PCT": 60
+}

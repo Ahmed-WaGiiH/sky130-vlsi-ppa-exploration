@@ -1,0 +1,8 @@
+{
+  "DESIGN_NAME": "dot_product_seq",
+  "VERILOG_FILES": "dir::src/dot_product_seq.v",
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 10,
+  "SYNTH_PARAMETERS": ["N=4", "W=8"],
+  "HOLD_VIOLATION_CORNERS": ["*tt*"]
+}

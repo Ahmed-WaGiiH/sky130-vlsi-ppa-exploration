@@ -1,0 +1,21 @@
+# EDA / LibreLane build outputs
+runs/
+configs/
+*.gds
+*.def
+*.lef
+*.spef
+*.sdf
+
+# Simulation artifacts
+sim
+*.vvp
+*.vcd
+*.fst
+*.out
+
+# Python & OS metadata
+__pycache__/
+*.pyc
+*:Zone.Identifier
+.DS_Store

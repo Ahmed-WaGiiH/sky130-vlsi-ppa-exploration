@@ -1,0 +1,12 @@
+tag,flow,design,N,W,CLOCK_PERIOD,FP_CORE_UTIL,RT_MAX_LAYER,PL_TARGET_DENSITY_PCT,SYNTH_STRATEGY,status,synth_cells,synth_area_um2,synth_ffs,setup_ws_tt_ns,setup_ws_ns,stdcell_area_um2,die_area_um2,utilization,wirelength_um,power_mW,drc_errors,lvs_errors
+B_par,full,dot_product_par,4,8,10,50,met5,,AREA 0,pass,1890,20502.163200,84,3.012,-3.217,24188.2,47886.3,0.594,43893,27.7081,0,0
+B_pipe2,full,dot_product_pipe2,4,8,10,50,met5,,AREA 0,pass,1857,20344.512000,149,4.627,-0.424,24025.5,47545.4,0.592,38065,8.7203,0,0
+B_pipemax,full,dot_product_pipemax,4,8,10,50,met5,,AREA 0,pass,1888,20848.745600,184,4.592,-0.455,25300.5,48635.6,0.609,39714,7.6336,0,0
+B_pipemax_N8,synth,dot_product_pipemax,8,8,10,,met5,,AREA 0,pass,3919,43220.201600,384,4.777,-0.641,,,,,11.4908,,
+B_seq,full,dot_product_seq,4,8,10,50,met5,,AREA 0,pass,741,9078.707200,104,3.941,-1.479,13052.5,22817.6,0.729,27536,51.2540,0,0
+S_par_7.0,full,dot_product_par,4,8,7,50,met5,,AREA 0,pass,1890,20502.163200,84,0.025,-6.272,24638.6,47886.3,0.605,44356,39.7721,0,0
+S_pipe2_4.8,full,dot_product_pipe2,4,8,4.8,50,met5,,AREA 0,pass,1857,20344.512000,149,0.073,-4.002,26904.6,47545.4,0.663,40396,20.7747,0,0
+S_pipe2_5.4,full,dot_product_pipe2,4,8,5.4,50,met5,,AREA 0,pass,1857,20344.512000,149,0.679,-3.401,26872,47545.4,0.663,40415,18.4608,0,0
+S_pipemax_4.6,full,dot_product_pipemax,4,8,4.6,50,met5,,AREA 0,pass,1888,20848.745600,184,0.060,-3.779,28548.6,48635.6,0.687,42849,18.7207,0,0
+S_pipemax_5.5,full,dot_product_pipemax,4,8,5.5,50,met5,,AREA 0,pass,1888,20848.745600,184,0.963,-2.873,28006.9,48635.6,0.674,42191,15.5272,0,0
+S_seq_6.1,full,dot_product_seq,4,8,6.1,50,met5,,AREA 0,pass,741,9078.707200,104,0.048,-5.364,13196.4,22817.6,0.737,27107,80.9617,0,0

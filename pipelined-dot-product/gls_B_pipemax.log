@@ -1,0 +1,1 @@
+[DOT] PASS dot_product_pipemax N=4 W=8 vectors=409 errors=0 latency=4 interval=1.00
